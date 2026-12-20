@@ -1,0 +1,6 @@
+body { width: 320px; margin: 0; padding: 12px; font: 13px system-ui, sans-serif; }
+button { width: 100%; padding: 8px; font-size: 14px; cursor: pointer; }
+#status { margin: 8px 0 4px; min-height: 1.2em; font-weight: 600; }
+#status.ok { color: #2e7d32; }
+#status.error { color: #c62828; }
+#preview { display: block; word-break: break-all; color: #555; }
